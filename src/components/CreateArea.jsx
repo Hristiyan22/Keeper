@@ -26,7 +26,7 @@ function CreateArea(props){
 
     return(<div>
         <form onSubmit={handleClick}>
-            <input onChange={handleTitle} value={title} name="Title" placeholder="title"/>
+            <input onChange={handleTitle} value={title} name="Title" placeholder="Title"/>
             <textarea onChange={handleContent} value={content } name="content" placeholder="Take a note..." rows="3"/>
             <button type="submit">Add</button>
         </form>
