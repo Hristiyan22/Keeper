@@ -1,14 +1,18 @@
 # Keeper App 📝
 
-A simple note-taking app built with React.
+Keeper App is a simple and user-friendly note-taking application. It allows users to easily create, store, and delete notes through a clean and intuitive interface.
 
 ## Features
-- Create notes with a title and content.
+- Create Notes – Quickly add new notes with a title and content.
+- Store Notes – Keep your notes organized in one convenient place.
+- Delete Notes – Remove notes you no longer need with a single click.
 
 ## Technologies
-- React
-- JavaScript
+- HTML
 - CSS
+- JavaScript
+- React
+
 
 ## Installation
 
